@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imagens do dia — Preços do CEASA</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+background:#f4f3ef;color:#15130f}
+header{background:#14532d;color:#fff;padding:18px 16px}
+h1{margin:0;font-size:22px}
+header p{margin:6px 0 0;color:#c9e4d3;font-size:16px}
+a.voltar{display:block;padding:14px 16px;background:#1f6b3b;color:#fff;
+text-decoration:none;font-weight:600;text-align:center}
+main{padding:14px}
+.c{background:#fff;border:1px solid #ddd9d0;border-radius:14px;
+padding:14px;margin-bottom:16px}
+.c h2{margin:0 0 10px;font-size:18px}
+.c img{width:100%;height:auto;border-radius:10px;display:block;
+border:1px solid #ddd9d0}
+.b{display:block;width:100%;margin-top:10px;padding:14px;border-radius:10px;
+border:0;background:#14532d;color:#fff;font-size:17px;font-weight:600;
+text-align:center;text-decoration:none;cursor:pointer}
+.b.alt{background:#fff;color:#14532d;border:2px solid #14532d}
+footer{padding:16px;color:#5a554a;font-size:14px;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+  <h1>Imagens do dia</h1>
+  <p>Cotação de quinta-feira, 17 de dezembro</p>
+</header>
+<a class="voltar" href="../">&larr; Voltar para o painel</a>
+<main>
+  <section class="c">
+    <h2>RAÍZES E TUBÉRCULOS</h2>
+    <img src="ceasa_2026-12-17_raizes.png" alt="Preços de raízes e tubérculos no CEASA/PE em quinta-feira, 17 de dezembro" loading="lazy">
+    <button class="b" data-arq="ceasa_2026-12-17_raizes.png" data-tit="RAÍZES E TUBÉRCULOS">Mandar no WhatsApp</button>
+    <a class="b alt" href="ceasa_2026-12-17_raizes.png" download>Baixar a imagem</a>
+  </section>
+  <section class="c">
+    <h2>CEBOLA, ALHO E TEMPEROS</h2>
+    <img src="ceasa_2026-12-17_temperos.png" alt="Preços de cebola, alho e temperos no CEASA/PE em quinta-feira, 17 de dezembro" loading="lazy">
+    <button class="b" data-arq="ceasa_2026-12-17_temperos.png" data-tit="CEBOLA, ALHO E TEMPEROS">Mandar no WhatsApp</button>
+    <a class="b alt" href="ceasa_2026-12-17_temperos.png" download>Baixar a imagem</a>
+  </section>
+  <section class="c">
+    <h2>LEGUMES</h2>
+    <img src="ceasa_2026-12-17_legumes.png" alt="Preços de legumes no CEASA/PE em quinta-feira, 17 de dezembro" loading="lazy">
+    <button class="b" data-arq="ceasa_2026-12-17_legumes.png" data-tit="LEGUMES">Mandar no WhatsApp</button>
+    <a class="b alt" href="ceasa_2026-12-17_legumes.png" download>Baixar a imagem</a>
+  </section>
+  <section class="c">
+    <h2>FRUTAS DA REGIÃO</h2>
+    <img src="ceasa_2026-12-17_frutas-regiao.png" alt="Preços de frutas da região no CEASA/PE em quinta-feira, 17 de dezembro" loading="lazy">
+    <button class="b" data-arq="ceasa_2026-12-17_frutas-regiao.png" data-tit="FRUTAS DA REGIÃO">Mandar no WhatsApp</button>
+    <a class="b alt" href="ceasa_2026-12-17_frutas-regiao.png" download>Baixar a imagem</a>
+  </section>
+  <section class="c">
+    <h2>OUTRAS FRUTAS</h2>
+    <img src="ceasa_2026-12-17_outras-frutas.png" alt="Preços de outras frutas no CEASA/PE em quinta-feira, 17 de dezembro" loading="lazy">
+    <button class="b" data-arq="ceasa_2026-12-17_outras-frutas.png" data-tit="OUTRAS FRUTAS">Mandar no WhatsApp</button>
+    <a class="b alt" href="ceasa_2026-12-17_outras-frutas.png" download>Baixar a imagem</a>
+  </section>
+</main>
+<footer>
+  Fonte: CEASA/PE. Preços de atacado — o valor de compra sai da negociação.<br>
+  Projeto de extensão universitária — UNINTER.
+</footer>
+<script>
+document.querySelectorAll(".b[data-arq]").forEach(function (b) {
+  if (!navigator.canShare) { b.style.display = "none"; return; }
+  b.addEventListener("click", async function () {
+    b.disabled = true;
+    var original = b.textContent;
+    b.textContent = "Preparando…";
+    try {
+      var r = await fetch(b.dataset.arq);
+      var blob = await r.blob();
+      var f = new File([blob], b.dataset.arq, { type: "image/png" });
+      if (navigator.canShare({ files: [f] })) {
+        await navigator.share({ files: [f], title: b.dataset.tit });
+      } else {
+        b.style.display = "none";
+      }
+    } catch (e) {
+      if (e && e.name !== "AbortError") {
+        b.textContent = "Não deu — use Baixar a imagem";
+        return;
+      }
+    } finally {
+      b.disabled = false;
+      if (b.textContent === "Preparando…") b.textContent = original;
+    }
+  });
+});
+</script>
+</body>
+</html>
