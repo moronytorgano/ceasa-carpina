@@ -1,0 +1,70 @@
+name: Atualizar cotação
+
+# Roda todo dia às 03h de Recife (06h UTC). O minuto 17 é de propósito:
+# agendamentos no minuto 0 disputam fila com o resto do mundo e atrasam.
+# "workflow_dispatch" deixa rodar na mão pelo site, na aba Actions.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar
+  cancel-in-progress: false
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    env:
+      TZ: America/Recife
+
+    steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
+      - name: Preparar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt
+
+      # Coleta uma janela de 5 dias, não só o dia de hoje. Assim uma
+      # execução que falhe, um feriado ou uma publicação atrasada do CEASA
+      # se resolvem sozinhos na próxima rodada. O cache do coletor evita
+      # rebaixar o que já está no CSV.
+      - name: Coletar a cotação
+        run: |
+          INICIO=$(date -d '5 days ago' +%d/%m/%Y)
+          FIM=$(date +%d/%m/%Y)
+          echo "Coletando de $INICIO até $FIM"
+          python coleta_ceasa_pe.py --inicio "$INICIO" --fim "$FIM" --delay 2
+
+      - name: Gerar o painel
+        run: python gerar_painel.py
+
+      - name: Gerar as imagens do dia
+        run: |
+          rm -f docs/imagens/*.png
+          python gerar_imagens_zap.py \
+            --csv dados/cotacoes_ceasa_pe.csv \
+            --fotos fotos \
+            --saida docs/imagens \
+            --index
+
+      - name: Publicar se mudou alguma coisa
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dados docs
+          if git diff --staged --quiet; then
+            echo "Nada mudou hoje."
+          else
+            git commit -m "Cotação de $(date +%d/%m/%Y)"
+            git push
+          fi

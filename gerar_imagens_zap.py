@@ -280,12 +280,104 @@ def montar(itens, titulo, dia, pasta_fotos, saida):
     return img.size
 
 
+def pagina_indice(dia, gerados):
+    """Pagina para abrir no celular e compartilhar as imagens no WhatsApp.
+
+    No celular, o botao usa o compartilhamento do proprio sistema. Onde ele
+    nao existir (navegador de computador), vira um link para baixar.
+    """
+    data = f"{DIAS[dia.weekday()]}, {dia.day} de {MESES[dia.month - 1]}"
+    cartoes = "\n".join(
+        f"""  <section class="c">
+    <h2>{t}</h2>
+    <img src="{a}" alt="Preços de {t.lower()} no CEASA/PE em {data}" loading="lazy">
+    <button class="b" data-arq="{a}" data-tit="{t}">Mandar no WhatsApp</button>
+    <a class="b alt" href="{a}" download>Baixar a imagem</a>
+  </section>"""
+        for t, a in gerados)
+
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imagens do dia — Preços do CEASA</title>
+<style>
+*{{box-sizing:border-box}}
+body{{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+background:#f4f3ef;color:#15130f}}
+header{{background:#14532d;color:#fff;padding:18px 16px}}
+h1{{margin:0;font-size:22px}}
+header p{{margin:6px 0 0;color:#c9e4d3;font-size:16px}}
+a.voltar{{display:block;padding:14px 16px;background:#1f6b3b;color:#fff;
+text-decoration:none;font-weight:600;text-align:center}}
+main{{padding:14px}}
+.c{{background:#fff;border:1px solid #ddd9d0;border-radius:14px;
+padding:14px;margin-bottom:16px}}
+.c h2{{margin:0 0 10px;font-size:18px}}
+.c img{{width:100%;height:auto;border-radius:10px;display:block;
+border:1px solid #ddd9d0}}
+.b{{display:block;width:100%;margin-top:10px;padding:14px;border-radius:10px;
+border:0;background:#14532d;color:#fff;font-size:17px;font-weight:600;
+text-align:center;text-decoration:none;cursor:pointer}}
+.b.alt{{background:#fff;color:#14532d;border:2px solid #14532d}}
+footer{{padding:16px;color:#5a554a;font-size:14px;line-height:1.5}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Imagens do dia</h1>
+  <p>Cotação de {data}</p>
+</header>
+<a class="voltar" href="../">&larr; Voltar para o painel</a>
+<main>
+{cartoes}
+</main>
+<footer>
+  Fonte: CEASA/PE. Preços de atacado — o valor de compra sai da negociação.<br>
+  Projeto de extensão universitária — UNINTER.
+</footer>
+<script>
+document.querySelectorAll(".b[data-arq]").forEach(function (b) {{
+  if (!navigator.canShare) {{ b.style.display = "none"; return; }}
+  b.addEventListener("click", async function () {{
+    b.disabled = true;
+    var original = b.textContent;
+    b.textContent = "Preparando…";
+    try {{
+      var r = await fetch(b.dataset.arq);
+      var blob = await r.blob();
+      var f = new File([blob], b.dataset.arq, {{ type: "image/png" }});
+      if (navigator.canShare({{ files: [f] }})) {{
+        await navigator.share({{ files: [f], title: b.dataset.tit }});
+      }} else {{
+        b.style.display = "none";
+      }}
+    }} catch (e) {{
+      if (e && e.name !== "AbortError") {{
+        b.textContent = "Não deu — use Baixar a imagem";
+        return;
+      }}
+    }} finally {{
+      b.disabled = false;
+      if (b.textContent === "Preparando…") b.textContent = original;
+    }}
+  }});
+}});
+</script>
+</body>
+</html>
+"""
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--csv", required=True, help="arquivo cotacoes_ceasa_pe.csv")
     ap.add_argument("--data", help="dia desejado, DD/MM/AAAA (padrao: hoje)")
     ap.add_argument("--fotos", default="fotos", help="pasta com as fotos dos produtos")
     ap.add_argument("--saida", default=".", help="pasta onde salvar as imagens")
+    ap.add_argument("--index", action="store_true",
+                    help="tambem gera um index.html para abrir no celular")
     args = ap.parse_args()
 
     pedido = None
@@ -305,15 +397,22 @@ def main():
         pasta = None
 
     Path(args.saida).mkdir(parents=True, exist_ok=True)
+    gerados = []
     for titulo, apelido, itens in GRUPOS:
         achados, faltando = buscar(tabela, itens)
         if not achados:
             print(f"  !! {titulo}: nenhum produto encontrado nesse dia"); continue
         arq = Path(args.saida) / f"ceasa_{dia.strftime('%Y-%m-%d')}_{apelido}.png"
         tam = montar(achados, titulo, dia, pasta, arq)
+        gerados.append((titulo, arq.name))
         print(f"  {arq.name}  {tam[0]}x{tam[1]}")
         if faltando:
             print(f"    sem cotação hoje: {', '.join(faltando)}")
+
+    if args.index and gerados:
+        pagina = Path(args.saida) / "index.html"
+        pagina.write_text(pagina_indice(dia, gerados), encoding="utf-8")
+        print(f"  {pagina.name}  ({len(gerados)} imagens)")
 
 
 if __name__ == "__main__":

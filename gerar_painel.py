@@ -310,6 +310,7 @@ def gerar_html(data_cotacao: date, itens: list[dict], aviso: str | None,
   <h1>Preços do CEASA/PE</h1>
   <p class="data">Cotação de {por_extenso(data_cotacao)}</p>
 </header>
+<a href="imagens/" style="display:block;background:#1f6b3b;color:#fff;text-decoration:none;padding:15px 16px;font-size:17px;font-weight:600;text-align:center;border-bottom:1px solid rgba(255,255,255,.2)">Imagens de hoje para mandar no grupo &rarr;</a>
 {bloco_aviso}
 <div class="busca-area">
   <label for="busca" style="display:block;font-size:16px;font-weight:600;margin-bottom:7px">
