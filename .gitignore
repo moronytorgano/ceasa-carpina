@@ -1,10 +1,10 @@
 # Cache do HTML bruto da coleta: grande, e reconstruido pelo coletor.
 cache_html/
 
-# Imagens geradas para o WhatsApp (saem novas a cada dia).
-whatsapp/
-saida/
-ceasa_*.png
+# Imagens geradas fora de docs/ (as de docs/imagens sao publicadas).
+/saida/
+/whatsapp/
+/ceasa_*.png
 
 # Python
 __pycache__/
