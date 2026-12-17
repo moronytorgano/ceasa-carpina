@@ -1,0 +1,21 @@
+# Cache do HTML bruto da coleta: grande, e reconstruido pelo coletor.
+cache_html/
+
+# Imagens geradas para o WhatsApp (saem novas a cada dia).
+whatsapp/
+saida/
+ceasa_*.png
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
