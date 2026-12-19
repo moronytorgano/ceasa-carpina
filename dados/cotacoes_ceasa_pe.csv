@@ -1,13 +1,4 @@
 ﻿data,categoria_slug,categoria,produto,unidade,procedencia,tipo,prmin,prmcom,prmax,situacao,grafico
-2026-12-14,aves-e-ovos,Aves e ovos,AVES DE GRANJA ABATIDAS,KG,PE,FRANGO-CONGELADO,"R$ 9,10","R$ 9,99","R$ 11,00",ESTÁVEL,abrir gráfico
-2026-12-14,aves-e-ovos,Aves e ovos,AVES DE GRANJA ABATIDAS,KG,PE,FRANGO-RESFRIADO,"R$ 10,39","R$ 10,39","R$ 10,39",ESTÁVEL,abrir gráfico
-2026-12-14,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,BRANCO EXTRA FILMADO,"R$ 174,00","R$ 180,00","R$ 186,00",FRACO,abrir gráfico
-2026-12-14,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,BRANCO GRANDE FILMADO,"R$ 168,00","R$ 174,00","R$ 174,00",FIRME,abrir gráfico
-2026-12-14,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,BRANCO MÉDIO FILMADO,"R$ 162,00","R$ 168,00","R$ 168,00",ESTÁVEL,abrir gráfico
-2026-12-14,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,EXTRA,"R$ 168,00","R$ 174,00","R$ 180,00",FRACO,abrir gráfico
-2026-12-14,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,GRANDE,"R$ 162,00","R$ 168,00","R$ 168,00",FIRME,abrir gráfico
-2026-12-14,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,MÉDIO,"R$ 156,00","R$ 162,00","R$ 162,00",ESTÁVEL,abrir gráfico
-2026-12-14,aves-e-ovos,Aves e ovos,OVOS VEMELHO,CX.30DZ,PE,EXTRA,"R$ 180,00","R$ 180,00","R$ 192,00",FRACO,abrir gráfico
 2026-12-14,carnes-e-laticinios,Carnes e laticinios,BOI,15 KG,PE-AL,GORDO,"R$ 390,00","R$ 390,00","R$ 390,00",ESTÁVEL,abrir gráfico
 2026-12-14,carnes-e-laticinios,Carnes e laticinios,CARNES FRESCAS,KG,PE,BOVINA DIANTEIRA,"R$ 23,00","R$ 23,00","R$ 23,00",ESTÁVEL,abrir gráfico
 2026-12-14,carnes-e-laticinios,Carnes e laticinios,CARNES FRESCAS,KG,PE,BOVINA TRASEIRA,"R$ 33,00","R$ 33,00","R$ 33,00",ESTÁVEL,abrir gráfico
