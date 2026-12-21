@@ -1,17 +1,17 @@
 {
- "data_cotacao": "2026-12-18",
- "gerado_em": "2026-12-19T09:05:33",
+ "data_cotacao": "2026-12-21",
+ "gerado_em": "2026-12-21T12:17:29",
  "fonte": "CEASA/PE",
- "total_itens": 144,
+ "total_itens": 140,
  "itens": [
   {
    "produto": "TOMATE",
    "tipo": "ESPECIAL",
    "unidade": "CX 25-28KG",
    "procedencia": "PE-PB-BA",
-   "min": 170.0,
-   "comum": 180.0,
-   "max": 190.0,
+   "min": 180.0,
+   "comum": 190.0,
+   "max": 200.0,
    "situacao": "FIRME",
    "busca": "TOMATE ESPECIAL CX 25 28KG"
   },
@@ -20,9 +20,9 @@
    "tipo": "EXTRA",
    "unidade": "CX 25-28KG",
    "procedencia": "PE-PB-BA",
-   "min": 200.0,
-   "comum": 210.0,
-   "max": 220.0,
+   "min": 210.0,
+   "comum": 220.0,
+   "max": 230.0,
    "situacao": "FIRME",
    "busca": "TOMATE EXTRA CX 25 28KG"
   },
@@ -31,9 +31,9 @@
    "tipo": "PRIMEIRA",
    "unidade": "CX 25-28KG",
    "procedencia": "PE-PB-BA",
-   "min": 140.0,
-   "comum": 150.0,
-   "max": 160.0,
+   "min": 150.0,
+   "comum": 160.0,
+   "max": 170.0,
    "situacao": "FIRME",
    "busca": "TOMATE PRIMEIRA CX 25 28KG"
   },
@@ -42,9 +42,9 @@
    "tipo": "SEGUNDA",
    "unidade": "CX 25-28KG",
    "procedencia": "PE-PB",
-   "min": 110.0,
-   "comum": 120.0,
-   "max": 130.0,
+   "min": 120.0,
+   "comum": 130.0,
+   "max": 140.0,
    "situacao": "FIRME",
    "busca": "TOMATE SEGUNDA CX 25 28KG"
   },
@@ -53,10 +53,10 @@
    "tipo": "LAVADA-COMUM",
    "unidade": "SC. 25KG",
    "procedencia": "BA-MG",
-   "min": 130.0,
-   "comum": 130.0,
-   "max": 140.0,
-   "situacao": "ESTÁVEL",
+   "min": 110.0,
+   "comum": 120.0,
+   "max": 120.0,
+   "situacao": "FRACO",
    "busca": "BATATINHA LAVADA COMUM SC 25KG"
   },
   {
@@ -64,10 +64,10 @@
    "tipo": "LAVADA-LISA",
    "unidade": "SACO 25 KG",
    "procedencia": "BA-MG",
-   "min": 145.0,
-   "comum": 145.0,
-   "max": 150.0,
-   "situacao": "ESTÁVEL",
+   "min": 130.0,
+   "comum": 140.0,
+   "max": 140.0,
+   "situacao": "FRACO",
    "busca": "BATATINHA LAVADA LISA SACO 25 KG"
   },
   {
@@ -86,10 +86,10 @@
    "tipo": "PERA",
    "unidade": "SACO 20 KG",
    "procedencia": "PE-BA-RN",
-   "min": 130.0,
-   "comum": 140.0,
-   "max": 145.0,
-   "situacao": "ESTÁVEL",
+   "min": 125.0,
+   "comum": 135.0,
+   "max": 140.0,
+   "situacao": "FRACO",
    "busca": "CEBOLA PERA SACO 20 KG"
   },
   {
@@ -97,10 +97,10 @@
    "tipo": "ROXA",
    "unidade": "SACO 20 KG",
    "procedencia": "PE-BA",
-   "min": 160.0,
-   "comum": 160.0,
-   "max": 170.0,
-   "situacao": "ESTÁVEL",
+   "min": 150.0,
+   "comum": 150.0,
+   "max": 160.0,
+   "situacao": "FRACO",
    "busca": "CEBOLA ROXA SACO 20 KG"
   },
   {
@@ -339,9 +339,9 @@
    "tipo": "",
    "unidade": "MOLHO 8-10KG",
    "procedencia": "PE-PB",
-   "min": 30.0,
-   "comum": 30.0,
-   "max": 40.0,
+   "min": 40.0,
+   "comum": 60.0,
+   "max": 60.0,
    "situacao": "FIRME",
    "busca": "COENTRO MOLHO 8 10KG"
   },
@@ -350,10 +350,10 @@
    "tipo": "PRIMEIRA",
    "unidade": "KG",
    "procedencia": "PE-PB",
-   "min": 6.43,
-   "comum": 6.43,
-   "max": 7.14,
-   "situacao": "ESTÁVEL",
+   "min": 7.14,
+   "comum": 7.86,
+   "max": 7.86,
+   "situacao": "FIRME",
    "busca": "PIMENTAO VERDE PRIMEIRA KG"
   },
   {
@@ -361,10 +361,10 @@
    "tipo": "PRIMEIRA",
    "unidade": "CX.13A14",
    "procedencia": "PE-PB",
-   "min": 90.0,
-   "comum": 90.0,
-   "max": 100.0,
-   "situacao": "ESTÁVEL",
+   "min": 100.0,
+   "comum": 110.0,
+   "max": 110.0,
+   "situacao": "FIRME",
    "busca": "PIMENTAO VERDE PRIMEIRA CX 13A14"
   },
   {
@@ -394,10 +394,10 @@
    "tipo": "PRIMEIRA",
    "unidade": "KG",
    "procedencia": "BA-MG-PE",
-   "min": 4.5,
-   "comum": 5.0,
+   "min": 4.0,
+   "comum": 4.5,
    "max": 5.0,
-   "situacao": "ESTÁVEL",
+   "situacao": "FRACO",
    "busca": "CENOURA VERMELHA PRIMEIRA KG"
   },
   {
@@ -405,10 +405,10 @@
    "tipo": "PRIMEIRA",
    "unidade": "CX.20KG",
    "procedencia": "BA-MG-PE",
-   "min": 90.0,
-   "comum": 100.0,
+   "min": 80.0,
+   "comum": 90.0,
    "max": 100.0,
-   "situacao": "ESTÁVEL",
+   "situacao": "FRACO",
    "busca": "CENOURA VERMELHA PRIMEIRA CX 20KG"
   },
   {
@@ -438,10 +438,10 @@
    "tipo": "COMUM",
    "unidade": "KG",
    "procedencia": "PE-ES",
-   "min": 3.0,
-   "comum": 3.0,
-   "max": 3.5,
-   "situacao": "FRACO",
+   "min": 4.0,
+   "comum": 4.0,
+   "max": 4.5,
+   "situacao": "FIRME",
    "busca": "CHUCHU COMUM KG"
   },
   {
@@ -449,10 +449,10 @@
    "tipo": "COMUM",
    "unidade": "SACO 18-20KG",
    "procedencia": "PE-ES",
-   "min": 60.0,
-   "comum": 60.0,
-   "max": 70.0,
-   "situacao": "FRACO",
+   "min": 80.0,
+   "comum": 80.0,
+   "max": 90.0,
+   "situacao": "FIRME",
    "busca": "CHUCHU COMUM SACO 18 20KG"
   },
   {
@@ -570,9 +570,9 @@
    "tipo": "ESPADA",
    "unidade": "CX 23-27KG",
    "procedencia": "PE",
-   "min": 70.0,
+   "min": 80.0,
    "comum": 80.0,
-   "max": 80.0,
+   "max": 100.0,
    "situacao": "ESTÁVEL",
    "busca": "MANGA ESPADA CX 23 27KG"
   },
@@ -581,9 +581,9 @@
    "tipo": "ROSA",
    "unidade": "CX 23-27KG",
    "procedencia": "PE",
-   "min": 90.0,
-   "comum": 100.0,
-   "max": 120.0,
+   "min": 100.0,
+   "comum": 120.0,
+   "max": 130.0,
    "situacao": "FIRME",
    "busca": "MANGA ROSA CX 23 27KG"
   },
@@ -592,10 +592,10 @@
    "tipo": "TOMMY-GRANDE",
    "unidade": "CX 23-27KG",
    "procedencia": "PE",
-   "min": 60.0,
-   "comum": 70.0,
-   "max": 80.0,
-   "situacao": "ESTÁVEL",
+   "min": 90.0,
+   "comum": 100.0,
+   "max": 100.0,
+   "situacao": "FIRME",
    "busca": "MANGA TOMMY GRANDE CX 23 27KG"
   },
   {
@@ -603,22 +603,11 @@
    "tipo": "TOMMY-PEQUENA",
    "unidade": "CX 23-27KG",
    "procedencia": "PE",
-   "min": 40.0,
-   "comum": 50.0,
+   "min": 50.0,
+   "comum": 60.0,
    "max": 60.0,
-   "situacao": "ESTÁVEL",
+   "situacao": "FIRME",
    "busca": "MANGA TOMMY PEQUENA CX 23 27KG"
-  },
-  {
-   "produto": "MANGABA",
-   "tipo": "",
-   "unidade": "CX 23-27KG",
-   "procedencia": "RN",
-   "min": 170.0,
-   "comum": 170.0,
-   "max": 170.0,
-   "situacao": "ESTÁVEL",
-   "busca": "MANGABA CX 23 27KG"
   },
   {
    "produto": "ALFACE",
@@ -680,10 +669,10 @@
    "tipo": "HÍBRIDO",
    "unidade": "KG",
    "procedencia": "PE",
-   "min": 2.59,
-   "comum": 2.59,
+   "min": 2.96,
+   "comum": 2.96,
    "max": 2.96,
-   "situacao": "FRACO",
+   "situacao": "FIRME",
    "busca": "REPOLHO HIBRIDO KG"
   },
   {
@@ -691,10 +680,10 @@
    "tipo": "HÍBRIDO",
    "unidade": "SACO 25-27KG",
    "procedencia": "PE-MG",
-   "min": 70.0,
-   "comum": 70.0,
-   "max": 80.0,
-   "situacao": "FRACO",
+   "min": 80.0,
+   "comum": 80.0,
+   "max": 90.0,
+   "situacao": "FIRME",
    "busca": "REPOLHO HIBRIDO SACO 25 27KG"
   },
   {
@@ -713,10 +702,10 @@
    "tipo": "MANTEIGA",
    "unidade": "KG",
    "procedencia": "SP-MG",
-   "min": 7.0,
-   "comum": 7.0,
-   "max": 7.0,
-   "situacao": "ESTÁVEL",
+   "min": 8.0,
+   "comum": 8.0,
+   "max": 8.0,
+   "situacao": "FIRME",
    "busca": "ABACATE MANTEIGA KG"
   },
   {
@@ -726,7 +715,7 @@
    "procedencia": "PB-PE-AL",
    "min": 500.0,
    "comum": 600.0,
-   "max": 600.0,
+   "max": 650.0,
    "situacao": "ESTÁVEL",
    "busca": "ABACAXI PEROLA GRANDE CENTO"
   },
@@ -736,9 +725,9 @@
    "unidade": "CENTO",
    "procedencia": "PB-PE-AL",
    "min": 300.0,
-   "comum": 300.0,
-   "max": 350.0,
-   "situacao": "ESTÁVEL",
+   "comum": 350.0,
+   "max": 400.0,
+   "situacao": "FIRME",
    "busca": "ABACAXI PEROLA MEDIO CENTO"
   },
   {
@@ -747,9 +736,9 @@
    "unidade": "CENTO",
    "procedencia": "PB",
    "min": 200.0,
-   "comum": 200.0,
+   "comum": 250.0,
    "max": 250.0,
-   "situacao": "ESTÁVEL",
+   "situacao": "FIRME",
    "busca": "ABACAXI PEROLA PEQUENO CENTO"
   },
   {
@@ -768,10 +757,10 @@
    "tipo": "COMUM",
    "unidade": "KG",
    "procedencia": "PE",
-   "min": 5.0,
-   "comum": 6.0,
-   "max": 6.0,
-   "situacao": "ESTÁVEL",
+   "min": 8.0,
+   "comum": 8.0,
+   "max": 10.0,
+   "situacao": "FIRME",
    "busca": "ACELGA HAKUSAI COMUM KG"
   },
   {
@@ -779,10 +768,10 @@
    "tipo": "",
    "unidade": "CX 23KG",
    "procedencia": "PE-PB",
-   "min": 80.0,
+   "min": 100.0,
    "comum": 100.0,
-   "max": 110.0,
-   "situacao": "FIRME",
+   "max": 120.0,
+   "situacao": "ESTÁVEL",
    "busca": "ACEROLA CX 23KG"
   },
   {
@@ -879,9 +868,9 @@
    "unidade": "SACO 20KG",
    "procedencia": "BA-MG-PE",
    "min": 100.0,
-   "comum": 100.0,
-   "max": 100.0,
-   "situacao": "ESTÁVEL",
+   "comum": 120.0,
+   "max": 130.0,
+   "situacao": "FIRME",
    "busca": "BETERRABA COMUM SACO 20KG"
   },
   {
@@ -890,9 +879,9 @@
    "unidade": "KG",
    "procedencia": "BA-MG-PE",
    "min": 5.0,
-   "comum": 5.0,
-   "max": 5.0,
-   "situacao": "ESTÁVEL",
+   "comum": 6.0,
+   "max": 6.5,
+   "situacao": "FIRME",
    "busca": "BETERRABA COMUM KG"
   },
   {
@@ -911,10 +900,10 @@
    "tipo": "",
    "unidade": "CX 22 KG",
    "procedencia": "PI",
-   "min": 120.0,
-   "comum": 130.0,
+   "min": 100.0,
+   "comum": 120.0,
    "max": 130.0,
-   "situacao": "FIRME",
+   "situacao": "FRACO",
    "busca": "CAJU CX 22 KG"
   },
   {
@@ -958,7 +947,7 @@
    "min": 6.0,
    "comum": 7.0,
    "max": 8.0,
-   "situacao": "FIRME",
+   "situacao": "ESTÁVEL",
    "busca": "CEBOLINHA MOLHO 0 8 1KG"
   },
   {
@@ -988,10 +977,10 @@
    "tipo": "VERDE",
    "unidade": "CENTO",
    "procedencia": "RN",
-   "min": 200.0,
-   "comum": 200.0,
-   "max": 220.0,
-   "situacao": "ESTÁVEL",
+   "min": 220.0,
+   "comum": 220.0,
+   "max": 230.0,
+   "situacao": "FIRME",
    "busca": "COCO VERDE CENTO"
   },
   {
@@ -1006,33 +995,11 @@
    "busca": "ESPINAFRE MOLHO 2 5 KG"
   },
   {
-   "produto": "FAVA",
-   "tipo": "COM-CASCA",
-   "unidade": "KG",
-   "procedencia": "PB-PE",
-   "min": 6.0,
-   "comum": 6.0,
-   "max": 6.0,
-   "situacao": "ESTÁVEL",
-   "busca": "FAVA COM CASCA KG"
-  },
-  {
-   "produto": "FEIJÃO VERDE",
-   "tipo": "COM CASCA",
-   "unidade": "KG",
-   "procedencia": "PB-PE",
-   "min": 6.0,
-   "comum": 6.0,
-   "max": 6.0,
-   "situacao": "ESTÁVEL",
-   "busca": "FEIJAO VERDE COM CASCA KG"
-  },
-  {
    "produto": "GOIABA",
    "tipo": "MADURA",
    "unidade": "CX 25-28KG",
    "procedencia": "PE",
-   "min": 90.0,
+   "min": 80.0,
    "comum": 100.0,
    "max": 100.0,
    "situacao": "ESTÁVEL",
@@ -1043,9 +1010,9 @@
    "tipo": "VERDE",
    "unidade": "CX 25-28KG",
    "procedencia": "PE",
-   "min": 100.0,
+   "min": 110.0,
    "comum": 120.0,
-   "max": 120.0,
+   "max": 130.0,
    "situacao": "ESTÁVEL",
    "busca": "GOIABA VERDE CX 25 28KG"
   },
@@ -1056,7 +1023,7 @@
    "procedencia": "PE",
    "min": 7.0,
    "comum": 7.0,
-   "max": 7.0,
+   "max": 7.5,
    "situacao": "ESTÁVEL",
    "busca": "GRAVIOLA KG"
   },
@@ -1076,9 +1043,9 @@
    "tipo": "DURA",
    "unidade": "10 UNID.",
    "procedencia": "PE",
-   "min": 150.0,
+   "min": 100.0,
    "comum": 200.0,
-   "max": 200.0,
+   "max": 300.0,
    "situacao": "ESTÁVEL",
    "busca": "JACA DURA 10 UNID"
   },
@@ -1088,9 +1055,9 @@
    "unidade": "10 UNID.",
    "procedencia": "PE",
    "min": 100.0,
-   "comum": 100.0,
-   "max": 100.0,
-   "situacao": "ESTÁVEL",
+   "comum": 150.0,
+   "max": 200.0,
+   "situacao": "FIRME",
    "busca": "JACA MOLE 10 UNID"
   },
   {
@@ -1142,7 +1109,7 @@
    "tipo": "-",
    "unidade": "CX.25a27",
    "procedencia": "SP-BA-PE",
-   "min": 50.0,
+   "min": 60.0,
    "comum": 60.0,
    "max": 80.0,
    "situacao": "ESTÁVEL",
@@ -1175,10 +1142,10 @@
    "tipo": "PRIMEIRA",
    "unidade": "CX 15a18",
    "procedencia": "PE-BA",
-   "min": 130.0,
-   "comum": 150.0,
-   "max": 160.0,
-   "situacao": "ESTÁVEL",
+   "min": 200.0,
+   "comum": 200.0,
+   "max": 240.0,
+   "situacao": "FIRME",
    "busca": "MARACUJA PRIMEIRA CX 15A18"
   },
   {
@@ -1186,10 +1153,10 @@
    "tipo": "SEGUNDA",
    "unidade": "CX.15a18",
    "procedencia": "PE-BA",
-   "min": 80.0,
-   "comum": 90.0,
-   "max": 100.0,
-   "situacao": "ESTÁVEL",
+   "min": 120.0,
+   "comum": 120.0,
+   "max": 150.0,
+   "situacao": "FIRME",
    "busca": "MARACUJA SEGUNDA CX 15A18"
   },
   {
@@ -1288,7 +1255,7 @@
    "min": 2.5,
    "comum": 3.0,
    "max": 3.5,
-   "situacao": "FIRME",
+   "situacao": "ESTÁVEL",
    "busca": "MELAO ESPANHOL KG"
   },
   {
@@ -1343,7 +1310,7 @@
    "min": 60.0,
    "comum": 60.0,
    "max": 70.0,
-   "situacao": "FRACO",
+   "situacao": "ESTÁVEL",
    "busca": "PEPINO AODAI CX 24 25KG"
   },
   {
@@ -1354,7 +1321,7 @@
    "min": 2.4,
    "comum": 2.4,
    "max": 2.8,
-   "situacao": "FRACO",
+   "situacao": "ESTÁVEL",
    "busca": "PEPINO AODAI KG"
   },
   {
@@ -1406,10 +1373,10 @@
    "tipo": "PRIMEIRA",
    "unidade": "CX 23a25KG",
    "procedencia": "BA-AL",
-   "min": 200.0,
-   "comum": 220.0,
-   "max": 240.0,
-   "situacao": "ESTÁVEL",
+   "min": 240.0,
+   "comum": 250.0,
+   "max": 260.0,
+   "situacao": "FIRME",
    "busca": "PINHA PRIMEIRA CX 23A25KG"
   },
   {
@@ -1417,10 +1384,10 @@
    "tipo": "SEGUNDA",
    "unidade": "CX 23a25KG",
    "procedencia": "BA-AL",
-   "min": 80.0,
-   "comum": 100.0,
-   "max": 100.0,
-   "situacao": "ESTÁVEL",
+   "min": 110.0,
+   "comum": 120.0,
+   "max": 130.0,
+   "situacao": "FIRME",
    "busca": "PINHA SEGUNDA CX 23A25KG"
   },
   {
@@ -1483,10 +1450,10 @@
    "tipo": "",
    "unidade": "CX 23 KG",
    "procedencia": "RN",
-   "min": 90.0,
-   "comum": 100.0,
-   "max": 100.0,
-   "situacao": "ESTÁVEL",
+   "min": 110.0,
+   "comum": 120.0,
+   "max": 120.0,
+   "situacao": "FIRME",
    "busca": "SIRIGUELA CX 23 KG"
   },
   {
@@ -1502,23 +1469,12 @@
   },
   {
    "produto": "TANGERINA",
-   "tipo": "PONKAN",
-   "unidade": "CX 22a23KG",
-   "procedencia": "PB",
-   "min": 120.0,
-   "comum": 130.0,
-   "max": 130.0,
-   "situacao": "ESTÁVEL",
-   "busca": "TANGERINA PONKAN CX 22A23KG"
-  },
-  {
-   "produto": "TANGERINA",
    "tipo": "VERONA",
    "unidade": "CX.25KG",
    "procedencia": "BA",
-   "min": 120.0,
+   "min": 140.0,
    "comum": 140.0,
-   "max": 140.0,
+   "max": 150.0,
    "situacao": "ESTÁVEL",
    "busca": "TANGERINA VERONA CX 25KG"
   },
@@ -1539,9 +1495,9 @@
    "unidade": "CX 14-18KG",
    "procedencia": "PE",
    "min": 160.0,
-   "comum": 170.0,
-   "max": 240.0,
-   "situacao": "ESTÁVEL",
+   "comum": 200.0,
+   "max": 200.0,
+   "situacao": "FIRME",
    "busca": "UVA NUBIA CX 14 18KG"
   },
   {
@@ -1551,7 +1507,7 @@
    "procedencia": "PE",
    "min": 180.0,
    "comum": 200.0,
-   "max": 210.0,
+   "max": 240.0,
    "situacao": "ESTÁVEL",
    "busca": "UVA VITORIA CX 14 18KG"
   },
@@ -1560,10 +1516,10 @@
    "tipo": "PRETA",
    "unidade": "CX 18-20KG",
    "procedencia": "PE",
-   "min": 90.0,
-   "comum": 90.0,
-   "max": 90.0,
-   "situacao": "ESTÁVEL",
+   "min": 100.0,
+   "comum": 120.0,
+   "max": 120.0,
+   "situacao": "FIRME",
    "busca": "UVA ISABEL PRETA CX 18 20KG"
   },
   {
