@@ -1,252 +1,4 @@
 ﻿data,categoria_slug,categoria,produto,unidade,procedencia,tipo,prmin,prmcom,prmax,situacao,grafico
-2026-12-16,aves-e-ovos,Aves e ovos,AVES DE GRANJA ABATIDAS,KG,PE,FRANGO-CONGELADO,"R$ 9,10","R$ 9,99","R$ 11,00",ESTÁVEL,abrir gráfico
-2026-12-16,aves-e-ovos,Aves e ovos,AVES DE GRANJA ABATIDAS,KG,PE,FRANGO-RESFRIADO,"R$ 10,39","R$ 10,39","R$ 10,39",ESTÁVEL,abrir gráfico
-2026-12-16,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,BRANCO EXTRA FILMADO,"R$ 174,00","R$ 180,00","R$ 186,00",ESTÁVEL,abrir gráfico
-2026-12-16,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,BRANCO GRANDE FILMADO,"R$ 168,00","R$ 174,00","R$ 174,00",ESTÁVEL,abrir gráfico
-2026-12-16,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,BRANCO MÉDIO FILMADO,"R$ 162,00","R$ 168,00","R$ 168,00",ESTÁVEL,abrir gráfico
-2026-12-16,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,EXTRA,"R$ 168,00","R$ 174,00","R$ 180,00",ESTÁVEL,abrir gráfico
-2026-12-16,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,GRANDE,"R$ 162,00","R$ 168,00","R$ 168,00",ESTÁVEL,abrir gráfico
-2026-12-16,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,MÉDIO,"R$ 156,00","R$ 162,00","R$ 162,00",ESTÁVEL,abrir gráfico
-2026-12-16,aves-e-ovos,Aves e ovos,OVOS VEMELHO,CX.30DZ,PE,EXTRA,"R$ 180,00","R$ 180,00","R$ 192,00",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,BOI,15 KG,PE-AL,GORDO,"R$ 390,00","R$ 390,00","R$ 390,00",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,CARNES FRESCAS,KG,PE,BOVINA DIANTEIRA,"R$ 23,00","R$ 23,00","R$ 23,00",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,CARNES FRESCAS,KG,PE,BOVINA TRASEIRA,"R$ 33,00","R$ 33,00","R$ 33,00",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,CARNES FRESCAS,15 KG,PE,CAPRINO/OVINO 15KG,"R$ 555,00","R$ 555,00","R$ 555,00",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,CARNES FRESCAS,KG,PE,SUÍNA CARCAÇA,"R$ 14,00","R$ 14,00","R$ 14,00",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,CHARQUE BOVINA,FARDO 5KG,RJ,DIANTEIRA,"R$ 210,00","R$ 214,70","R$ 220,00",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,CHARQUE BOVINA,FARDO 5KG,SP-MG-RJ,PA - JERKED BEEF,"R$ 170,00","R$ 172,90","R$ 180,00",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,CHARQUE BOVINA,FARDO 5KG,RJ,PONTA DE AGULHA,"R$ 180,00","R$ 198,90","R$ 198,90",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,LEITE - INTEGRAL,CX 12 UNID 1LT,PE,LONGA VIDA,"R$ 69,90","R$ 72,00","R$ 72,00",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,MANTEIGA COMUM,,PE,C/SAL CX 12 UNID 200GRS,"R$ 105,00","R$ 108,90","R$ 110,00",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,MANTEIGA COMUM,,PE,LATA COM 10 KG,"R$ 479,90","R$ 480,00","R$ 486,00",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,MARGARINA,CX 24 UN 250GRS,,VEGETAL,"R$ 57,00","R$ 60,00","R$ 61,70",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,QUEIJO,KG,PE,COALHO,"R$ 27,00","R$ 33,00","R$ 35,00",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,QUEIJO,KG,PE,MUSSARELA,"R$ 30,00","R$ 38,00","R$ 38,90",ESTÁVEL,abrir gráfico
-2026-12-16,carnes-e-laticinios,Carnes e laticinios,QUEIJO,KG,PE,PRATO,"R$ 33,00","R$ 39,90","R$ 43,00",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,AMENDOIM CRU,SACO 25 KG,SP,COM CASCA,"R$ 140,00","R$ 140,00","R$ 140,00",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,ARROZ BRANCO,FARDO 30 KG,SC-RS-MG-PR,BRANCO TIPO 1,"R$ 126,00","R$ 149,70","R$ 152,70",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,ARROZ PARBOILIZADO,FARDO 30 KG,SC-RS-MG-PR,PARBOILIZADO TIPO 1,"R$ 124,20","R$ 126,00","R$ 128,70",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,AÇÚCAR,FARDO 30KG,PE,CRISTAL,"R$ 89,49","R$ 90,00","R$ 97,00",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,CAFÉ,SACO.5Kg,PE,,"R$ 235,00","R$ 239,90","R$ 249,00",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,ERVA DOCE,KG,PB,,"R$ 60,00","R$ 60,00","R$ 60,00",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,FARINHA DE MANDIOCA,FARDO 30KG,PR-PE,SECA MÉDIA BRANCA TIPO 1,"R$ 95,70","R$ 99,00","R$ 101,70",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,FARINHA DE TRIGO COMUM,FARDO 10 KG,PE,SEM-FERMENTO,"R$ 39,90","R$ 42,50","R$ 42,90",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,FEIJÃO,FARDO 30KG,BA-GO-MG,CARIOQUINHA-TP1,"R$ 228,00","R$ 243,00","R$ 257,70",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,FEIJÃO,FARDO 30KG,BA-PE,MACASSAR-TP1,"R$ 178,00","R$ 195,00","R$ 215,00",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,FEIJÃO,FARDO 30KG,PR,PRETO-TP1,"R$ 230,70","R$ 238,00","R$ 243,00",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,MILHO,SACO 60 KG,PE-BA-GO-SE,AMARELO,"R$ 120,00","R$ 120,00","R$ 120,00",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,MILHO,FARDO-30KG,PE-BA-GO-SE,AMARELO,"R$ 64,30","R$ 77,70","R$ 85,50",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,PIMENTA DO REINO,KG,AL-ES-MA,GRÃO,"R$ 50,00","R$ 50,00","R$ 50,00",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,PIMENTA DO REINO,KG,AL-ES-MA,MOÍDA,"R$ 50,00","R$ 50,00","R$ 50,00",ESTÁVEL,abrir gráfico
-2026-12-16,cereais-e-diversos,Cereais e diversos,ÓLEO,CX 20 LTS 900ML,PE-BA-RS,SOJA,"R$ 172,00","R$ 172,90","R$ 174,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,ALPÍNEA,PAC,PE,5 UNID,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,ALSTROEMÉRIA,MOLHO,PE,"0,400 KG","R$ 30,00","R$ 30,00","R$ 30,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,ANGÉLICA,PAC,PE,50 UNID,"R$ 15,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,ARRUDA,MOLHO,PE,50 HASTES,"R$ 50,00","R$ 50,00","R$ 50,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,AVENCA,10 PAC,PE,100 UNID,"R$ 40,00","R$ 40,00","R$ 40,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,BOCA DE LEÃO,MOLHO,PE,"0,650 KG","R$ 25,00","R$ 25,00","R$ 30,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,CARINHO DE MÃE,MOLHO,PE,"2,508 KG","R$ 25,00","R$ 25,00","R$ 30,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,CELSA,PAC,PE,10 KG,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,flores,Flores,CHUVA DE PRATA,MOLHO,PE,"4,208 KG","R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,flores,Flores,COPO DE LEITE,PAC,PE,10 UNID,"R$ 20,00","R$ 20,00","R$ 25,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,CRAVO BRANCO,PAC,PE,50 UNID,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,ESTRELÍTZIA,PAC,PE,5 UNID,"R$ 15,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,FLORES DO CAMPO,PCTE,PE,"1,5 KG","R$ 30,00","R$ 30,00","R$ 30,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,GIPSOFILA,PAC,PE,"0,300 KG","R$ 30,00","R$ 30,00","R$ 30,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,GIRASSOL,PAC,PE,6 UNID,"R$ 15,00","R$ 15,00","R$ 20,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,GÉRBERA,DZ,PE,12 UNID,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,HELICÔNIA CARIBE,PAC,PE,5 UNID,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,HELICÔNIA ROSTRADA (GRANDE),PAC,PE,5 UNID,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,HELICÔNIA ROSTRADA (PEQUENA),PAC,PE,5 UNID,"R$ 15,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,JASMIM,MOLHO,PE,"2,0 KG","R$ 15,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,LISIANTO,MOLHO,PE,"0,650 KG","R$ 15,00","R$ 15,00","R$ 30,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,LÍRIO,MOLHO,PE,12 UNID,"R$ 60,00","R$ 60,00","R$ 70,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,MELINDRE,CENTO,PE,100 UNID,"R$ 15,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,MONSENHOR (CRISNTEMO),PAC,PE,"1,5 KG","R$ 20,00","R$ 20,00","R$ 35,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,PAPIRO,MOLHO,PE,50 HASTES,"R$ 10,00","R$ 10,00","R$ 10,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,ROSA (CORES DIVERSAS ),PCTE60,PE,UNID,"R$ 35,00","R$ 35,00","R$ 35,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,ROSA (PE),PAC,PE,20 UNID,"R$ 25,00","R$ 25,00","R$ 25,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,ROSA (SP),PAC,SP,20 UNID,"R$ 25,00","R$ 25,00","R$ 30,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,ROSA (VERMELHA),PAC,PE,60 UNID,"R$ 40,00","R$ 40,00","R$ 40,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,TANGO,MOLHO,PE,"0,300 KG","R$ 45,00","R$ 45,00","R$ 50,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,ÁSTER,MOLHO,PE,"3,5 KG","R$ 30,00","R$ 30,00","R$ 30,00",ESTÁVEL,abrir gráfico
-2026-12-16,flores,Flores,ÁSTER MARIANA,MOLHO,PE,"3,0 KG","R$ 40,00","R$ 40,00","R$ 40,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,ABACATE,KG,SP-MG-PE,COMUM,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,frutas,Frutas,ABACATE,KG,SP-MG,MANTEIGA,"R$ 7,00","R$ 7,00","R$ 7,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,ABACAXI PÉROLA,CENTO,PB-PE-AL,GRANDE,"R$ 500,00","R$ 600,00","R$ 600,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,ABACAXI PÉROLA,CENTO,PB-PE-AL,MÉDIO,"R$ 300,00","R$ 300,00","R$ 350,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,ABACAXI PÉROLA,CENTO,PB,PEQUENO,"R$ 200,00","R$ 200,00","R$ 250,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,ACEROLA,CX 23KG,PE-PB,,"R$ 70,00","R$ 70,00","R$ 80,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,AL-BA,COMPRIDA CAT I,"R$ 120,00","R$ 120,00","R$ 130,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,AL-BA,COMPRIDA CAT II,"R$ 100,00","R$ 100,00","R$ 110,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,AL-BA,COMPRIDA CAT III,"R$ 80,00","R$ 80,00","R$ 90,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,AL-BA,COMPRIDA EXTRA,"R$ 140,00","R$ 140,00","R$ 150,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,PE,MAÇÃ CAT I,"R$ 50,00","R$ 50,00","R$ 50,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,PE,MAÇÃ CAT II,"R$ 40,00","R$ 40,00","R$ 40,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,PE,MAÇÃ EXTRA,"R$ 60,00","R$ 60,00","R$ 60,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,PE,PACOVAN CAT I,"R$ 15,00","R$ 18,00","R$ 18,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,PE,PACOVAN CAT II,"R$ 12,00","R$ 13,00","R$ 13,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,PE,PACOVAN CAT III,"R$ 8,00","R$ 10,00","R$ 10,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,KG,PE,PACOVAN CAT I-KG,"R$ 0,97","R$ 1,17","R$ 1,17",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,PE,PACOVAN EXTRA,"R$ 20,00","R$ 20,00","R$ 25,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,CE,PRATA CAT I,"R$ 25,00","R$ 25,00","R$ 25,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,CE,PRATA CAT II,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,BANANA,CENTO,CE,PRATA CAT III,"R$ 12,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,CAJU,CX 22 KG,PI,,"R$ 110,00","R$ 120,00","R$ 130,00",FIRME,abrir gráfico
-2026-12-16,frutas,Frutas,CAJÁ,CX.25KG,RN,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,frutas,Frutas,CAJÁ UMBU,CX 25 KG,PE-RN,,"R$ 140,00","R$ 150,00","R$ 150,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,COCO,CENTO,RN-AL-PE-PB,SECO GRANDE,"R$ 260,00","R$ 270,00","R$ 280,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,COCO,CENTO,RN-AL-PE-PB,SECO PEQUENO,"R$ 150,00","R$ 180,00","R$ 200,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,COCO,CENTO,RN,VERDE,"R$ 190,00","R$ 200,00","R$ 200,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,GOIABA,CX 25-28KG,PE,MADURA,"R$ 80,00","R$ 90,00","R$ 100,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,GOIABA,CX 25-28KG,PE,VERDE,"R$ 120,00","R$ 120,00","R$ 130,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,GRAVIOLA,KG,PE,,"R$ 7,00","R$ 7,00","R$ 7,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,JACA,10 UNID.,PE,DURA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,frutas,Frutas,JACA,10 UNID.,PE,MOLE,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,frutas,Frutas,LARANJA MIMO,KG,AL,-,"R$ 1,75","R$ 1,75","R$ 2,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,LARANJA MIMO,CX 20KG,AL,GRANDE,"R$ 35,00","R$ 35,00","R$ 40,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,LARANJA MIMO,CX 20KG,AL,PEQUENA,"R$ 20,00","R$ 25,00","R$ 30,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,LARANJA PERA,CX.20KG,SE,-,"R$ 35,00","R$ 40,00","R$ 45,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,LARANJA PERA,KG,SE,-,"R$ 1,75","R$ 2,00","R$ 2,25",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,LARANJA PERA,CENTO,SE,GRANDE,"R$ 45,00","R$ 50,00","R$ 50,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,LARANJA PERA,CENTO,SE,PEQUENA,"R$ 30,00","R$ 35,00","R$ 40,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,LIMÃO TAITI,CX.25a27,SP-BA-PE,-,"R$ 60,00","R$ 70,00","R$ 80,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MAMÃO,KG,RN-PE,FORMOSA,"R$ 3,00","R$ 4,00","R$ 4,50",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MAMÃO,KG,PB-RN,HAVAÍ,"R$ 4,50","R$ 5,00","R$ 6,00",FRACO,abrir gráfico
-2026-12-16,frutas,Frutas,MANGA,CX 23-27KG,PE,ESPADA,"R$ 70,00","R$ 70,00","R$ 80,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MANGA,CX 23-27KG,PE,ROSA,"R$ 60,00","R$ 80,00","R$ 80,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MANGA,CX 23-27KG,PE,TOMMY-GRANDE,"R$ 60,00","R$ 70,00","R$ 70,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MANGA,CX 23-27KG,PE,TOMMY-PEQUENA,"R$ 40,00","R$ 50,00","R$ 50,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MANGABA,CX 23-27KG,RN,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,frutas,Frutas,MARACUJÁ,CX 15a18,PE-BA,PRIMEIRA,"R$ 130,00","R$ 140,00","R$ 150,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MARACUJÁ,CX.15a18,PE-BA,SEGUNDA,"R$ 90,00","R$ 100,00","R$ 100,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MAÇÃ FUJI,CX 18KG,SC-RS,120a165 FRUTOS,"R$ 144,00","R$ 150,00","R$ 150,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MAÇÃ FUJI,CX 18KG,SC-RS,180a198 FRUTOS,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,frutas,Frutas,MAÇÃ FUJI,CX 18KG,SC-RS,220a250 FRUTOS,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,frutas,Frutas,MAÇÃ GALA,CX 18KG,SC-RS,120a165 FRUTOS,"R$ 135,00","R$ 145,00","R$ 150,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MAÇÃ GALA,CX 18KG,SC-RS,180a198 FRUTOS,"R$ 125,00","R$ 130,00","R$ 130,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MAÇÃ GALA,CX 18KG,SC-RS,220a250 FRUTOS,"R$ 100,00","R$ 100,00","R$ 110,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MAÇÃ IMPORTADA,CX 20KG,ARG,GRAN SMITH,"R$ 235,00","R$ 235,00","R$ 240,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MAÇÃ RED IMPORTADA,CX 20KG,ARG,113a125 FRUTOS,"R$ 235,00","R$ 235,00","R$ 240,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MELANCIA-REDONDA,KG,PE-RN-BA,GRANDE,"R$ 1,80","R$ 2,00","R$ 2,20",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MELANCIA-REDONDA,KG,PE-RN-BA,PEQUENA,"R$ 1,50","R$ 1,50","R$ 1,70",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MELANCIA-REDONDA,KG,PE-RN-BA,SEM-SEMENTE,"R$ 2,00","R$ 2,00","R$ 2,50",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MELÃO,KG,PE-RN,ESPANHOL,"R$ 2,00","R$ 2,50","R$ 3,00",FIRME,abrir gráfico
-2026-12-16,frutas,Frutas,MELÃO,KG,RN,JAPONÊS,"R$ 2,50","R$ 2,50","R$ 3,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MORANGO,CX. 1-KG,ES-BA,-,"R$ 38,00","R$ 45,00","R$ 55,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,MORANGO,CX. 3KG,ES-BA,MORANGUITO,"R$ 100,00","R$ 110,00","R$ 110,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,PERA DANJOUR IMPORTADA,CX 18-20KG,ARG,TIPO 120-150 FRUTOS,"R$ 160,00","R$ 165,00","R$ 170,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,PERA DANJOUR IMPORTADA,CX 18-20KG,ARG,TIPO 80-110 FRUTOS,"R$ 190,00","R$ 200,00","R$ 205,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,PINHA,CX 23a25KG,BA-AL,PRIMEIRA,"R$ 200,00","R$ 220,00","R$ 230,00",FRACO,abrir gráfico
-2026-12-16,frutas,Frutas,PINHA,CX 23a25KG,BA-AL,SEGUNDA,"R$ 100,00","R$ 100,00","R$ 120,00",FRACO,abrir gráfico
-2026-12-16,frutas,Frutas,PITOMBA,CX 20 KG,PE,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,frutas,Frutas,PÊSSEGO,CX 6-8KG,SP,NACIONAL,"R$ 60,00","R$ 60,00","R$ 60,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,SAPOTA,CX.23KG,RN,,"R$ 200,00","R$ 230,00","R$ 230,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,SAPOTI,CX 23 KG,RN,,"R$ 100,00","R$ 140,00","R$ 150,00",FRACO,abrir gráfico
-2026-12-16,frutas,Frutas,SIRIGUELA,CX 23 KG,RN,,"R$ 90,00","R$ 100,00","R$ 100,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,TAMARINDO,CX 11 KG,PE,,"R$ 40,00","R$ 50,00","R$ 60,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,TANGERINA,CX.25KG,PE,CRAVO,"R$ 75,00","R$ 80,00","R$ 80,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,TANGERINA,CX.25KG,SP,MURCOTT,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,frutas,Frutas,TANGERINA,CX 22a23KG,PB,PONKAN,"R$ 120,00","R$ 130,00","R$ 130,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,TANGERINA,CX.25KG,BA,VERONA,"R$ 120,00","R$ 140,00","R$ 140,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,UMBU,CX 25 KG,RN,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,frutas,Frutas,UVA,CX.14-18KG,PE,ITALIA,"R$ 160,00","R$ 170,00","R$ 170,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,UVA,CX 14-18KG,PE,NUBIA,"R$ 160,00","R$ 170,00","R$ 240,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,UVA,CX 14-18KG,PE,VITORIA,"R$ 180,00","R$ 200,00","R$ 210,00",ESTÁVEL,abrir gráfico
-2026-12-16,frutas,Frutas,UVA ISABEL,CX 18-20KG,PE,PRETA,"R$ 90,00","R$ 90,00","R$ 90,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ABOBRINHA,KG,PE,ITALIANA,"R$ 7,00","R$ 7,00","R$ 7,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ABÓBORA (JERIMUM),KG,PE,CABOCLA,"R$ 3,00","R$ 3,00","R$ 3,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ABÓBORA (JERIMUM),KG,PE,JACAREZINHO,"R$ 3,00","R$ 3,00","R$ 3,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ABÓBORA (JERIMUM),KG,BA-PE-RN,LEITE,"R$ 3,50","R$ 4,00","R$ 4,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ACELGA ( HAKUSAI ),KG,PE,COMUM,"R$ 5,00","R$ 6,00","R$ 6,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,AGRIÃO,"MOLHO 0,100KG",,,"R$ 2,00","R$ 2,00","R$ 2,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,AIPIM (MACAXEIRA),CX 25KG,PB-PE,ROSA,"R$ 60,00","R$ 65,00","R$ 70,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,AIPO,"MOLHO 0,415 KG",PE,,"R$ 5,00","R$ 5,00","R$ 6,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ALFACE,UNID.,PE-PB,AMERICANA,"R$ 1,50","R$ 2,00","R$ 2,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ALFACE,UNID.,PE-PB,CRESPA,"R$ 1,00","R$ 1,00","R$ 1,50",FRACO,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ALFACE,UNID.,PE-PB,LISA,"R$ 1,00","R$ 1,00","R$ 1,50",FRACO,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ALHO IMPORTADO,CX 10KG,CHI,BRANCO Nº5,"R$ 185,00","R$ 185,00","R$ 185,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ALHO IMPORTADO,CX 10KG,CHI,BRANCO Nº6,"R$ 195,00","R$ 195,00","R$ 195,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ALHO IMPORTADO,CX 10KG,ARG,ROXO Nº4,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ALHO IMPORTADO,CX 10KG,ARG,ROXO Nº5,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ALHO IMPORTADO,CX 10KG,ARG,ROXO Nº6,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ALHO NACIONAL,CX 10KG,GO,ROXO Nº4,"R$ 140,00","R$ 140,00","R$ 140,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ALHO NACIONAL,CX 10KG,GO,ROXO Nº5,"R$ 175,00","R$ 175,00","R$ 175,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ALHO NACIONAL,CX 10KG,GO,ROXO Nº6,"R$ 210,00","R$ 210,00","R$ 210,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BATATA DOCE,SC. 50KG,RN-PE-PB,BATATEIRA,"R$ 150,00","R$ 160,00","R$ 170,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BATATA DOCE,15 KG,RN-PE-PB,BATATEIRA,"R$ 55,00","R$ 60,00","R$ 60,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BATATA DOCE,SC.20KG,SP,BATATEIRA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BATATA DOCE,SC.25 KG,PE,PAULISTINHA,"R$ 75,00","R$ 75,00","R$ 80,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BATATA DOCE,15 KG,CE,ROXA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BATATA DOCE,SC. 50KG,CE,ROXA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BATATINHA,SC. 25KG,BA-MG,LAVADA-COMUM,"R$ 130,00","R$ 130,00","R$ 140,00",FIRME,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BATATINHA,SACO 25 KG,BA-MG,LAVADA-LISA,"R$ 145,00","R$ 145,00","R$ 150,00",FIRME,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BATATINHA,SC. 25KG,BA,SUJA-LISA,"R$ 145,00","R$ 150,00","R$ 150,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BERINJELA,KG,PE,COMUM,"R$ 2,00","R$ 3,00","R$ 3,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BETERRABA,SACO 20KG,BA-MG-PE,COMUM,"R$ 100,00","R$ 100,00","R$ 100,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BETERRABA,KG,BA-MG-PE,COMUM,"R$ 5,00","R$ 5,00","R$ 5,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,BRÓCOLIS,"MOLHO 0,350 KG",PE,,"R$ 4,00","R$ 4,00","R$ 4,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CARÁ SO TOMÈ,15 KG,PB,EXTRA,"R$ 100,00","R$ 100,00","R$ 120,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CARÁ SÃO TOMÉ,15 KG,PE-PB,PRIMEIRA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CARÁ SÃO TOMÉ,15 KG,PE-PB,SEGUNDA,"R$ 60,00","R$ 70,00","R$ 70,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CEBOLA,SACO 20 KG,ARG,PERA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CEBOLA,SACO 20 KG,PE-BA-RN,PERA,"R$ 120,00","R$ 140,00","R$ 140,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CEBOLA,SACO 20 KG,RS-SC,PERA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CEBOLA,SACO 20 KG,PE-BA,ROXA,"R$ 160,00","R$ 160,00","R$ 170,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CEBOLINHA,"MOLHO 0,8-1KG",PE,,"R$ 6,00","R$ 6,00","R$ 7,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CENOURA VERMELHA,KG,BA-MG-PE,PRIMEIRA,"R$ 4,50","R$ 5,00","R$ 5,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CENOURA VERMELHA,CX.20KG,BA-MG-PE,PRIMEIRA,"R$ 90,00","R$ 100,00","R$ 100,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CENOURA VERMELHA,KG,BA-MG-PE,SEGUNDA,"R$ 3,00","R$ 3,50","R$ 3,50",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CENOURA VERMELHA,CX.20KG,BA-MG-PE,SEGUNDA,"R$ 60,00","R$ 70,00","R$ 70,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CHICÓRIA,UNID.,PE,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CHUCHU,KG,PE-ES,COMUM,"R$ 2,50","R$ 3,00","R$ 4,00",FRACO,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,CHUCHU,SACO 18-20KG,PE-ES,COMUM,"R$ 50,00","R$ 60,00","R$ 80,00",FRACO,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,COENTRO,MOLHO 8-10KG,PE-PB,,"R$ 25,00","R$ 30,00","R$ 30,00",FRACO,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,COUVE,KG,PE,COMUM,"R$ 15,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,COUVE,KG,PE,FLOR,"R$ 7,00","R$ 7,00","R$ 8,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,ESPINAFRE,"MOLHO 2,5 KG",PE,,"R$ 10,00","R$ 10,00","R$ 10,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,FAVA,KG,PB-PE,COM-CASCA,"R$ 5,00","R$ 5,00","R$ 5,00",FRACO,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,FEIJÃO VERDE,KG,PB-PE,COM CASCA,"R$ 5,00","R$ 5,00","R$ 5,00",FRACO,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,HORTELÃ,"MOLHO 0,550 KG",PE,,"R$ 5,00","R$ 5,00","R$ 5,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,INHAME DA COSTA,15 KG,PB-PE-MA,PRIMEIRA,"R$ 150,00","R$ 170,00","R$ 180,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,INHAME DA COSTA,15 KG,PB-PE,SEGUNDA,"R$ 80,00","R$ 80,00","R$ 100,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,JILÓ,KG,PE,,"R$ 8,00","R$ 8,00","R$ 8,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,MAXIXE,CENTO,PE,-,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,MAXIXE,KG,PE,KG,"R$ 8,00","R$ 8,00","R$ 8,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,MILHO VERDE,50 ESPIGAS,PE,,"R$ 40,00","R$ 50,00","R$ 60,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,PEPINO,CX. 24-25KG,PE,AODAI,"R$ 60,00","R$ 60,00","R$ 60,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,PEPINO,KG,PE,AODAI,"R$ 2,40","R$ 2,40","R$ 2,40",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,PEPINO,KG,PE,CAIPIRA,"R$ 1,67","R$ 2,00","R$ 2,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,PEPINO,SACO 28-30KG,PE,CAIPIRA,"R$ 50,00","R$ 60,00","R$ 60,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,PIMENTÃO VERDE,KG,PE-PB,PRIMEIRA,"R$ 5,71","R$ 6,43","R$ 7,14",FRACO,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,PIMENTÃO VERDE,CX.13A14,PE-PB,PRIMEIRA,"R$ 80,00","R$ 90,00","R$ 100,00",FRACO,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,PIMENTÃO VERDE,KG,PE-PB,SEGUNDA,"R$ 4,29","R$ 5,00","R$ 5,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,PIMENTÃO VERDE,CX.13A14,PE-PB,SEGUNDA,"R$ 60,00","R$ 70,00","R$ 70,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,QUIABO,CENTO,PE,CENTO,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,QUIABO,KG,PE,KG,"R$ 10,00","R$ 10,00","R$ 10,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,RABANETE,"MOLHO 0,129 KG",PE,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,REPOLHO,KG,PE,HÍBRIDO,"R$ 2,96","R$ 3,33","R$ 3,33",FRACO,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,REPOLHO,SACO 25-27KG,PE-MG,HÍBRIDO,"R$ 80,00","R$ 90,00","R$ 90,00",FRACO,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,REPOLHO,KG,,ROXO,"R$ 10,00","R$ 10,00","R$ 10,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,SALSA,"MOLHO 0,395 KG",PE,,"R$ 6,00","R$ 6,00","R$ 7,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,TOMATE,CX 25-28KG,PE-PB-BA,ESPECIAL,"R$ 130,00","R$ 140,00","R$ 150,00",FIRME,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,TOMATE,CX 25-28KG,PE-PB-BA,EXTRA,"R$ 160,00","R$ 170,00","R$ 180,00",FIRME,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,TOMATE,CX 25-28KG,PE-PB-BA,PRIMEIRA,"R$ 100,00","R$ 110,00","R$ 120,00",FIRME,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,TOMATE,CX 25-28KG,PE-PB,SEGUNDA,"R$ 80,00","R$ 90,00","R$ 100,00",FIRME,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,VAGEM,KG,PE,FINA,"R$ 10,00","R$ 10,00","R$ 10,00",ESTÁVEL,abrir gráfico
-2026-12-16,hortalicas,Hortalicas,VAGEM,KG,PE,GROSSA,"R$ 8,00","R$ 8,00","R$ 8,00",ESTÁVEL,abrir gráfico
-2026-12-16,pescados,Pescados,BACALHAU,CX 25 KG,,SAITH,"R$ 1.997,50","R$ 1.997,50","R$ 1.997,50",ESTÁVEL,abrir gráfico
-2026-12-16,pescados,Pescados,CAMARÃO COM CASCA,KG,SC,GRANDE,"R$ 39,00","R$ 39,00","R$ 39,00",ESTÁVEL,abrir gráfico
-2026-12-16,pescados,Pescados,CAMARÃO COM CASCA,KG,SC,MÉDIO,"R$ 33,00","R$ 33,00","R$ 33,00",ESTÁVEL,abrir gráfico
-2026-12-16,pescados,Pescados,CAMARÃO COM CASCA,KG,SC,PEQUENO,"R$ 29,00","R$ 29,00","R$ 29,00",ESTÁVEL,abrir gráfico
-2026-12-16,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,SC,ALBACORA,"R$ 11,90","R$ 12,50","R$ 12,50",ESTÁVEL,abrir gráfico
-2026-12-16,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,RS-SC,ANCHOVA,"R$ 15,60","R$ 15,60","R$ 18,90",ESTÁVEL,abrir gráfico
-2026-12-16,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,RS-SC,CASTANHA,"R$ 12,59","R$ 12,59","R$ 14,90",ESTÁVEL,abrir gráfico
-2026-12-16,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,,CAVALINHA,"R$ 9,99","R$ 12,50","R$ 12,90",ESTÁVEL,abrir gráfico
-2026-12-16,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,MA,CIOBA,"R$ 51,90","R$ 51,90","R$ 51,90",ESTÁVEL,abrir gráfico
-2026-12-16,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,RS-SC,CORVINA,"R$ 12,50","R$ 12,50","R$ 13,50",ESTÁVEL,abrir gráfico
-2026-12-16,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,SC,SARDINHA,"R$ 12,90","R$ 12,90","R$ 13,90",ESTÁVEL,abrir gráfico
-2026-12-16,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,,TAINHA,"R$ 13,90","R$ 13,90","R$ 15,90",ESTÁVEL,abrir gráfico
 2026-12-17,aves-e-ovos,Aves e ovos,AVES DE GRANJA ABATIDAS,KG,PE,FRANGO-CONGELADO,"R$ 9,10","R$ 9,99","R$ 11,00",ESTÁVEL,abrir gráfico
 2026-12-17,aves-e-ovos,Aves e ovos,AVES DE GRANJA ABATIDAS,KG,PE,FRANGO-RESFRIADO,"R$ 10,39","R$ 10,39","R$ 10,39",ESTÁVEL,abrir gráfico
 2026-12-17,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,BRANCO EXTRA FILMADO,"R$ 174,00","R$ 180,00","R$ 186,00",ESTÁVEL,abrir gráfico
@@ -991,3 +743,251 @@
 2026-12-21,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,RS-SC,CORVINA,"R$ 12,50","R$ 12,50","R$ 13,50",ESTÁVEL,abrir gráfico
 2026-12-21,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,SC,SARDINHA,"R$ 12,90","R$ 12,90","R$ 13,90",ESTÁVEL,abrir gráfico
 2026-12-21,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,,TAINHA,"R$ 13,90","R$ 13,90","R$ 15,90",ESTÁVEL,abrir gráfico
+2026-12-22,aves-e-ovos,Aves e ovos,AVES DE GRANJA ABATIDAS,KG,PE,FRANGO-CONGELADO,"R$ 9,10","R$ 9,99","R$ 11,00",ESTÁVEL,abrir gráfico
+2026-12-22,aves-e-ovos,Aves e ovos,AVES DE GRANJA ABATIDAS,KG,PE,FRANGO-RESFRIADO,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,BRANCO EXTRA FILMADO,"R$ 168,00","R$ 174,00","R$ 186,00",ESTÁVEL,abrir gráfico
+2026-12-22,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,BRANCO GRANDE FILMADO,"R$ 156,00","R$ 162,00","R$ 174,00",ESTÁVEL,abrir gráfico
+2026-12-22,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,BRANCO MÉDIO FILMADO,"R$ 156,00","R$ 156,00","R$ 156,00",ESTÁVEL,abrir gráfico
+2026-12-22,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,EXTRA,"R$ 162,00","R$ 168,00","R$ 180,00",ESTÁVEL,abrir gráfico
+2026-12-22,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,GRANDE,"R$ 150,00","R$ 156,00","R$ 168,00",ESTÁVEL,abrir gráfico
+2026-12-22,aves-e-ovos,Aves e ovos,OVOS BRANCO,CX.30DZ,PE,MÉDIO,"R$ 150,00","R$ 150,00","R$ 150,00",ESTÁVEL,abrir gráfico
+2026-12-22,aves-e-ovos,Aves e ovos,OVOS VEMELHO,CX.30DZ,PE,EXTRA,"R$ 168,00","R$ 180,00","R$ 192,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,BOI,15 KG,PE-AL,GORDO,"R$ 390,00","R$ 390,00","R$ 390,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,CARNES FRESCAS,KG,PE,BOVINA DIANTEIRA,"R$ 23,00","R$ 23,00","R$ 23,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,CARNES FRESCAS,KG,PE,BOVINA TRASEIRA,"R$ 33,00","R$ 33,00","R$ 33,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,CARNES FRESCAS,15 KG,PE,CAPRINO/OVINO 15KG,"R$ 555,00","R$ 555,00","R$ 555,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,CARNES FRESCAS,KG,PE,SUÍNA CARCAÇA,"R$ 14,00","R$ 14,00","R$ 14,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,CHARQUE BOVINA,FARDO 5KG,RJ,DIANTEIRA,"R$ 210,00","R$ 214,70","R$ 215,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,CHARQUE BOVINA,FARDO 5KG,SP-MG-RJ,PA - JERKED BEEF,"R$ 176,00","R$ 176,00","R$ 180,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,CHARQUE BOVINA,FARDO 5KG,RJ,PONTA DE AGULHA,"R$ 185,00","R$ 185,00","R$ 200,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,LEITE - INTEGRAL,CX 12 UNID 1LT,PE,LONGA VIDA,"R$ 69,00","R$ 72,00","R$ 73,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,MANTEIGA COMUM,,PE,C/SAL CX 12 UNID 200GRS,"R$ 105,00","R$ 106,70","R$ 109,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,MANTEIGA COMUM,,PE,LATA COM 10 KG,"R$ 479,90","R$ 480,00","R$ 486,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,MARGARINA,CX 24 UN 250GRS,,VEGETAL,"R$ 60,00","R$ 61,70","R$ 62,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,QUEIJO,KG,PE,COALHO,"R$ 25,00","R$ 30,00","R$ 35,00",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,QUEIJO,KG,PE,MUSSARELA,"R$ 30,00","R$ 38,00","R$ 38,90",ESTÁVEL,abrir gráfico
+2026-12-22,carnes-e-laticinios,Carnes e laticinios,QUEIJO,KG,PE,PRATO,"R$ 33,00","R$ 39,90","R$ 43,00",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,AMENDOIM CRU,SACO 25 KG,SP,COM CASCA,"R$ 140,00","R$ 140,00","R$ 140,00",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,ARROZ BRANCO,FARDO 30 KG,SC-RS-MG-PR,BRANCO TIPO 1,"R$ 126,00","R$ 140,00","R$ 150,00",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,ARROZ PARBOILIZADO,FARDO 30 KG,SC-RS-MG-PR,PARBOILIZADO TIPO 1,"R$ 123,00","R$ 126,00","R$ 127,50",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,AÇÚCAR,FARDO 30KG,PE,CRISTAL,"R$ 92,00","R$ 92,00","R$ 98,00",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,CAFÉ,SACO.5Kg,PE,,"R$ 235,00","R$ 239,90","R$ 249,00",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,ERVA DOCE,KG,PB,,"R$ 60,00","R$ 60,00","R$ 60,00",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,FARINHA DE MANDIOCA,FARDO 30KG,PR-PE,SECA MÉDIA BRANCA TIPO 1,"R$ 96,00","R$ 99,00","R$ 100,20",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,FARINHA DE TRIGO COMUM,FARDO 10 KG,PE,SEM-FERMENTO,"R$ 39,00","R$ 40,00","R$ 42,50",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,FEIJÃO,FARDO 30KG,BA-GO-MG,CARIOQUINHA-TP1,"R$ 228,00","R$ 231,00","R$ 243,70",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,FEIJÃO,FARDO 30KG,BA-PE,MACASSAR-TP1,"R$ 178,00","R$ 195,00","R$ 198,00",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,FEIJÃO,FARDO 30KG,PR,PRETO-TP1,"R$ 230,70","R$ 238,00","R$ 276,00",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,MILHO,SACO 60 KG,PE-BA-GO-SE,AMARELO,"R$ 120,00","R$ 120,00","R$ 120,00",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,MILHO,FARDO-30KG,PE-BA-GO-SE,AMARELO,"R$ 64,30","R$ 80,00","R$ 85,50",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,PIMENTA DO REINO,KG,AL-ES-MA,GRÃO,"R$ 50,00","R$ 50,00","R$ 50,00",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,PIMENTA DO REINO,KG,AL-ES-MA,MOÍDA,"R$ 50,00","R$ 50,00","R$ 50,00",ESTÁVEL,abrir gráfico
+2026-12-22,cereais-e-diversos,Cereais e diversos,ÓLEO,CX 20 LTS 900ML,PE-BA-RS,SOJA,"R$ 172,00","R$ 172,90","R$ 174,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,ALPÍNEA,PAC,PE,5 UNID,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,ALSTROEMÉRIA,MOLHO,PE,"0,400 KG","R$ 30,00","R$ 30,00","R$ 30,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,ANGÉLICA,PAC,PE,50 UNID,"R$ 15,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,ARRUDA,MOLHO,PE,50 HASTES,"R$ 50,00","R$ 50,00","R$ 50,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,AVENCA,10 PAC,PE,100 UNID,"R$ 40,00","R$ 40,00","R$ 40,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,BOCA DE LEÃO,MOLHO,PE,"0,650 KG","R$ 25,00","R$ 25,00","R$ 30,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,CARINHO DE MÃE,MOLHO,PE,"2,508 KG","R$ 25,00","R$ 25,00","R$ 30,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,CELSA,PAC,PE,10 KG,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,flores,Flores,CHUVA DE PRATA,MOLHO,PE,"4,208 KG","R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,flores,Flores,COPO DE LEITE,PAC,PE,10 UNID,"R$ 20,00","R$ 20,00","R$ 25,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,CRAVO BRANCO,PAC,PE,50 UNID,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,ESTRELÍTZIA,PAC,PE,5 UNID,"R$ 15,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,FLORES DO CAMPO,PCTE,PE,"1,5 KG","R$ 30,00","R$ 30,00","R$ 30,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,GIPSOFILA,PAC,PE,"0,300 KG","R$ 30,00","R$ 30,00","R$ 30,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,GIRASSOL,PAC,PE,6 UNID,"R$ 15,00","R$ 15,00","R$ 20,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,GÉRBERA,DZ,PE,12 UNID,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,HELICÔNIA CARIBE,PAC,PE,5 UNID,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,HELICÔNIA ROSTRADA (GRANDE),PAC,PE,5 UNID,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,HELICÔNIA ROSTRADA (PEQUENA),PAC,PE,5 UNID,"R$ 15,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,JASMIM,MOLHO,PE,"2,0 KG","R$ 15,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,LISIANTO,MOLHO,PE,"0,650 KG","R$ 15,00","R$ 15,00","R$ 30,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,LÍRIO,MOLHO,PE,12 UNID,"R$ 60,00","R$ 60,00","R$ 70,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,MELINDRE,CENTO,PE,100 UNID,"R$ 15,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,MONSENHOR (CRISNTEMO),PAC,PE,"1,5 KG","R$ 20,00","R$ 20,00","R$ 35,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,PAPIRO,MOLHO,PE,50 HASTES,"R$ 10,00","R$ 10,00","R$ 10,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,ROSA (CORES DIVERSAS ),PCTE60,PE,UNID,"R$ 35,00","R$ 35,00","R$ 35,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,ROSA (PE),PAC,PE,20 UNID,"R$ 25,00","R$ 25,00","R$ 25,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,ROSA (SP),PAC,SP,20 UNID,"R$ 25,00","R$ 25,00","R$ 30,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,ROSA (VERMELHA),PAC,PE,60 UNID,"R$ 40,00","R$ 40,00","R$ 40,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,TANGO,MOLHO,PE,"0,300 KG","R$ 45,00","R$ 45,00","R$ 50,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,ÁSTER,MOLHO,PE,"3,5 KG","R$ 30,00","R$ 30,00","R$ 30,00",ESTÁVEL,abrir gráfico
+2026-12-22,flores,Flores,ÁSTER MARIANA,MOLHO,PE,"3,0 KG","R$ 40,00","R$ 40,00","R$ 40,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,ABACATE,KG,SP-MG-PE,COMUM,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,ABACATE,KG,SP-MG,MANTEIGA,"R$ 7,50","R$ 8,00","R$ 8,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,ABACAXI PÉROLA,CENTO,PB-PE-AL,GRANDE,"R$ 500,00","R$ 600,00","R$ 650,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,ABACAXI PÉROLA,CENTO,PB-PE-AL,MÉDIO,"R$ 300,00","R$ 350,00","R$ 400,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,ABACAXI PÉROLA,CENTO,PB,PEQUENO,"R$ 200,00","R$ 250,00","R$ 250,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,ACEROLA,CX 23KG,PE-PB,,"R$ 70,00","R$ 90,00","R$ 100,00",FRACO,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,AL-BA,COMPRIDA CAT I,"R$ 120,00","R$ 120,00","R$ 130,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,AL-BA,COMPRIDA CAT II,"R$ 100,00","R$ 100,00","R$ 110,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,AL-BA,COMPRIDA CAT III,"R$ 80,00","R$ 80,00","R$ 90,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,AL-BA,COMPRIDA EXTRA,"R$ 140,00","R$ 140,00","R$ 150,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,PE,MAÇÃ CAT I,"R$ 50,00","R$ 50,00","R$ 50,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,PE,MAÇÃ CAT II,"R$ 40,00","R$ 40,00","R$ 40,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,PE,MAÇÃ EXTRA,"R$ 60,00","R$ 60,00","R$ 60,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,PE,PACOVAN CAT I,"R$ 15,00","R$ 18,00","R$ 18,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,PE,PACOVAN CAT II,"R$ 12,00","R$ 13,00","R$ 13,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,PE,PACOVAN CAT III,"R$ 8,00","R$ 10,00","R$ 10,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,KG,PE,PACOVAN CAT I-KG,"R$ 0,97","R$ 1,17","R$ 1,17",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,PE,PACOVAN EXTRA,"R$ 20,00","R$ 20,00","R$ 25,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,CE,PRATA CAT I,"R$ 25,00","R$ 25,00","R$ 25,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,CE,PRATA CAT II,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,BANANA,CENTO,CE,PRATA CAT III,"R$ 12,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,CAJU,CX 22 KG,PI,,"R$ 100,00","R$ 120,00","R$ 120,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,CAJÁ,CX.25KG,RN,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,CAJÁ UMBU,CX 25 KG,PE-RN,,"R$ 140,00","R$ 150,00","R$ 150,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,COCO,CENTO,RN-AL-PE-PB,SECO GRANDE,"R$ 260,00","R$ 270,00","R$ 280,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,COCO,CENTO,RN-AL-PE-PB,SECO PEQUENO,"R$ 170,00","R$ 180,00","R$ 200,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,COCO,CENTO,RN,VERDE,"R$ 220,00","R$ 220,00","R$ 250,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,GOIABA,CX 25-28KG,PE,MADURA,"R$ 80,00","R$ 100,00","R$ 100,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,GOIABA,CX 25-28KG,PE,VERDE,"R$ 110,00","R$ 120,00","R$ 130,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,GRAVIOLA,KG,PE,,"R$ 7,00","R$ 7,00","R$ 7,50",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,JACA,10 UNID.,PE,DURA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,JACA,10 UNID.,PE,MOLE,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,LARANJA MIMO,KG,AL,-,"R$ 1,75","R$ 1,75","R$ 2,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,LARANJA MIMO,CX 20KG,AL,GRANDE,"R$ 35,00","R$ 35,00","R$ 40,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,LARANJA MIMO,CX 20KG,AL,PEQUENA,"R$ 20,00","R$ 25,00","R$ 30,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,LARANJA PERA,CX.20KG,SE,-,"R$ 35,00","R$ 40,00","R$ 45,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,LARANJA PERA,KG,SE,-,"R$ 1,75","R$ 2,00","R$ 2,25",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,LARANJA PERA,CENTO,SE,GRANDE,"R$ 45,00","R$ 50,00","R$ 50,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,LARANJA PERA,CENTO,SE,PEQUENA,"R$ 30,00","R$ 35,00","R$ 40,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,LIMÃO TAITI,CX.25a27,SP-BA-PE,-,"R$ 60,00","R$ 70,00","R$ 80,00",FIRME,abrir gráfico
+2026-12-22,frutas,Frutas,MAMÃO,KG,RN-PE,FORMOSA,"R$ 3,00","R$ 4,00","R$ 4,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MAMÃO,KG,PB-RN,HAVAÍ,"R$ 4,50","R$ 5,00","R$ 6,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MANGA,CX 23-27KG,PE,ESPADA,"R$ 80,00","R$ 80,00","R$ 100,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MANGA,CX 23-27KG,PE,ROSA,"R$ 100,00","R$ 120,00","R$ 130,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MANGA,CX 23-27KG,PE,TOMMY-GRANDE,"R$ 90,00","R$ 100,00","R$ 100,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MANGA,CX 23-27KG,PE,TOMMY-PEQUENA,"R$ 50,00","R$ 60,00","R$ 60,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MANGABA,CX 23-27KG,RN,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,MARACUJÁ,CX 15a18,PE-BA,PRIMEIRA,"R$ 200,00","R$ 200,00","R$ 240,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MARACUJÁ,CX.15a18,PE-BA,SEGUNDA,"R$ 110,00","R$ 120,00","R$ 120,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MAÇÃ FUJI,CX 18KG,SC-RS,120a165 FRUTOS,"R$ 144,00","R$ 150,00","R$ 150,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MAÇÃ FUJI,CX 18KG,SC-RS,180a198 FRUTOS,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,MAÇÃ FUJI,CX 18KG,SC-RS,220a250 FRUTOS,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,MAÇÃ GALA,CX 18KG,SC-RS,120a165 FRUTOS,"R$ 135,00","R$ 145,00","R$ 150,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MAÇÃ GALA,CX 18KG,SC-RS,180a198 FRUTOS,"R$ 125,00","R$ 130,00","R$ 130,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MAÇÃ GALA,CX 18KG,SC-RS,220a250 FRUTOS,"R$ 100,00","R$ 100,00","R$ 110,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MAÇÃ IMPORTADA,CX 20KG,ARG,GRAN SMITH,"R$ 235,00","R$ 235,00","R$ 240,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MAÇÃ RED IMPORTADA,CX 20KG,ARG,113a125 FRUTOS,"R$ 235,00","R$ 235,00","R$ 240,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MELANCIA-REDONDA,KG,PE-RN-BA,GRANDE,"R$ 1,80","R$ 2,00","R$ 2,20",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MELANCIA-REDONDA,KG,PE-RN-BA,PEQUENA,"R$ 1,40","R$ 1,50","R$ 1,50",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MELANCIA-REDONDA,KG,PE-RN-BA,SEM-SEMENTE,"R$ 2,00","R$ 2,00","R$ 2,50",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MELÃO,KG,PE-RN,ESPANHOL,"R$ 2,50","R$ 3,00","R$ 3,50",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MELÃO,KG,RN,JAPONÊS,"R$ 2,50","R$ 2,50","R$ 3,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,MORANGO,CX. 1-KG,ES-BA,-,"R$ 50,00","R$ 55,00","R$ 60,00",FIRME,abrir gráfico
+2026-12-22,frutas,Frutas,MORANGO,CX. 3KG,ES-BA,MORANGUITO,"R$ 130,00","R$ 140,00","R$ 140,00",FIRME,abrir gráfico
+2026-12-22,frutas,Frutas,PERA DANJOUR IMPORTADA,CX 18-20KG,ARG,TIPO 120-150 FRUTOS,"R$ 160,00","R$ 165,00","R$ 170,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,PERA DANJOUR IMPORTADA,CX 18-20KG,ARG,TIPO 80-110 FRUTOS,"R$ 190,00","R$ 200,00","R$ 205,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,PINHA,CX 23a25KG,BA-AL,PRIMEIRA,"R$ 220,00","R$ 230,00","R$ 240,00",FRACO,abrir gráfico
+2026-12-22,frutas,Frutas,PINHA,CX 23a25KG,BA-AL,SEGUNDA,"R$ 100,00","R$ 120,00","R$ 120,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,PITOMBA,CX 20 KG,PE,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,PÊSSEGO,CX 6-8KG,SP,NACIONAL,"R$ 70,00","R$ 70,00","R$ 70,00",FIRME,abrir gráfico
+2026-12-22,frutas,Frutas,SAPOTA,CX.23KG,RN,,"R$ 220,00","R$ 230,00","R$ 230,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,SAPOTI,CX 23 KG,RN,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,SIRIGUELA,CX 23 KG,RN,,"R$ 110,00","R$ 120,00","R$ 120,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,TAMARINDO,CX 11 KG,PE,,"R$ 50,00","R$ 50,00","R$ 60,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,TANGERINA,CX.25KG,PE,CRAVO,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,TANGERINA,CX.25KG,SP,MURCOTT,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,TANGERINA,CX 22a23KG,PB,PONKAN,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,TANGERINA,CX.25KG,BA,VERONA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,UMBU,CX 25 KG,RN,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,frutas,Frutas,UVA,CX.14-18KG,PE,ITALIA,"R$ 160,00","R$ 170,00","R$ 170,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,UVA,CX 14-18KG,PE,NUBIA,"R$ 160,00","R$ 200,00","R$ 200,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,UVA,CX 14-18KG,PE,VITORIA,"R$ 180,00","R$ 200,00","R$ 240,00",ESTÁVEL,abrir gráfico
+2026-12-22,frutas,Frutas,UVA ISABEL,CX 18-20KG,PE,PRETA,"R$ 100,00","R$ 120,00","R$ 120,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ABOBRINHA,KG,PE,ITALIANA,"R$ 8,00","R$ 8,00","R$ 8,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ABÓBORA (JERIMUM),KG,PE,CABOCLA,"R$ 3,00","R$ 3,00","R$ 3,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ABÓBORA (JERIMUM),KG,PE,JACAREZINHO,"R$ 3,00","R$ 3,00","R$ 3,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ABÓBORA (JERIMUM),KG,BA-PE-RN,LEITE,"R$ 3,50","R$ 4,00","R$ 4,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ACELGA ( HAKUSAI ),KG,PE,COMUM,"R$ 8,00","R$ 8,00","R$ 10,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,AGRIÃO,"MOLHO 0,100KG",,,"R$ 2,00","R$ 2,00","R$ 2,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,AIPIM (MACAXEIRA),CX 25KG,PB-PE,ROSA,"R$ 60,00","R$ 65,00","R$ 70,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,AIPO,"MOLHO 0,415 KG",PE,,"R$ 5,00","R$ 5,00","R$ 6,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ALFACE,UNID.,PE-PB,AMERICANA,"R$ 1,50","R$ 2,00","R$ 2,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ALFACE,UNID.,PE-PB,CRESPA,"R$ 1,00","R$ 1,00","R$ 1,50",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ALFACE,UNID.,PE-PB,LISA,"R$ 1,00","R$ 1,00","R$ 1,50",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ALHO IMPORTADO,CX 10KG,CHI,BRANCO Nº5,"R$ 185,00","R$ 185,00","R$ 185,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ALHO IMPORTADO,CX 10KG,CHI,BRANCO Nº6,"R$ 195,00","R$ 195,00","R$ 195,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ALHO IMPORTADO,CX 10KG,ARG,ROXO Nº4,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ALHO IMPORTADO,CX 10KG,ARG,ROXO Nº5,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ALHO IMPORTADO,CX 10KG,ARG,ROXO Nº6,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ALHO NACIONAL,CX 10KG,GO,ROXO Nº4,"R$ 140,00","R$ 140,00","R$ 140,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ALHO NACIONAL,CX 10KG,GO,ROXO Nº5,"R$ 175,00","R$ 175,00","R$ 175,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ALHO NACIONAL,CX 10KG,GO,ROXO Nº6,"R$ 210,00","R$ 210,00","R$ 210,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BATATA DOCE,SC. 50KG,RN-PE-PB,BATATEIRA,"R$ 150,00","R$ 160,00","R$ 170,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BATATA DOCE,15 KG,RN-PE-PB,BATATEIRA,"R$ 55,00","R$ 60,00","R$ 65,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BATATA DOCE,SC.20KG,SP,BATATEIRA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BATATA DOCE,SC.25 KG,PE,PAULISTINHA,"R$ 75,00","R$ 75,00","R$ 80,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BATATA DOCE,15 KG,CE,ROXA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BATATA DOCE,SC. 50KG,CE,ROXA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BATATINHA,SC. 25KG,BA-MG,LAVADA-COMUM,"R$ 110,00","R$ 120,00","R$ 120,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BATATINHA,SACO 25 KG,BA-MG,LAVADA-LISA,"R$ 140,00","R$ 140,00","R$ 150,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BATATINHA,SC. 25KG,BA,SUJA-LISA,"R$ 145,00","R$ 150,00","R$ 150,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BERINJELA,KG,PE,COMUM,"R$ 3,00","R$ 3,00","R$ 3,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BETERRABA,SACO 20KG,BA-MG-PE,COMUM,"R$ 100,00","R$ 120,00","R$ 120,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BETERRABA,KG,BA-MG-PE,COMUM,"R$ 5,00","R$ 6,00","R$ 6,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,BRÓCOLIS,"MOLHO 0,350 KG",PE,,"R$ 4,00","R$ 4,00","R$ 4,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CARÁ SO TOMÈ,15 KG,PB,EXTRA,"R$ 100,00","R$ 100,00","R$ 120,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CARÁ SÃO TOMÉ,15 KG,PE-PB,PRIMEIRA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CARÁ SÃO TOMÉ,15 KG,PE-PB,SEGUNDA,"R$ 60,00","R$ 70,00","R$ 70,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CEBOLA,SACO 20 KG,ARG,PERA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CEBOLA,SACO 20 KG,PE-BA-RN,PERA,"R$ 125,00","R$ 135,00","R$ 140,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CEBOLA,SACO 20 KG,RS-SC,PERA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CEBOLA,SACO 20 KG,PE-BA,ROXA,"R$ 150,00","R$ 150,00","R$ 160,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CEBOLINHA,"MOLHO 0,8-1KG",PE,,"R$ 6,00","R$ 7,00","R$ 8,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CENOURA VERMELHA,KG,BA-MG-PE,PRIMEIRA,"R$ 4,00","R$ 4,50","R$ 5,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CENOURA VERMELHA,CX.20KG,BA-MG-PE,PRIMEIRA,"R$ 80,00","R$ 90,00","R$ 100,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CENOURA VERMELHA,KG,BA-MG-PE,SEGUNDA,"R$ 3,00","R$ 3,50","R$ 3,50",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CENOURA VERMELHA,CX.20KG,BA-MG-PE,SEGUNDA,"R$ 60,00","R$ 70,00","R$ 70,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CHICÓRIA,UNID.,PE,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CHUCHU,KG,PE-ES,COMUM,"R$ 2,00","R$ 2,50","R$ 2,50",FRACO,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,CHUCHU,SACO 18-20KG,PE-ES,COMUM,"R$ 40,00","R$ 50,00","R$ 50,00",FRACO,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,COENTRO,MOLHO 8-10KG,PE-PB,,"R$ 20,00","R$ 30,00","R$ 30,00",FRACO,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,COUVE,KG,PE,COMUM,"R$ 15,00","R$ 15,00","R$ 15,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,COUVE,KG,PE,FLOR,"R$ 7,00","R$ 7,00","R$ 8,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,ESPINAFRE,"MOLHO 2,5 KG",PE,,"R$ 10,00","R$ 10,00","R$ 10,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,FAVA,KG,PB-PE,COM-CASCA,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,FEIJÃO VERDE,KG,PB-PE,COM CASCA,"R$ 10,00","R$ 10,00","R$ 10,00",FIRME,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,HORTELÃ,"MOLHO 0,550 KG",PE,,"R$ 5,00","R$ 5,00","R$ 5,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,INHAME DA COSTA,15 KG,PB-PE-MA,PRIMEIRA,"R$ 150,00","R$ 170,00","R$ 180,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,INHAME DA COSTA,15 KG,PB-PE,SEGUNDA,"R$ 80,00","R$ 80,00","R$ 100,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,JILÓ,KG,PE,,"R$ 8,00","R$ 8,00","R$ 8,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,MAXIXE,CENTO,PE,-,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,MAXIXE,KG,PE,KG,"R$ 8,00","R$ 8,00","R$ 8,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,MILHO VERDE,50 ESPIGAS,PE,,"R$ 50,00","R$ 50,00","R$ 60,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,PEPINO,CX. 24-25KG,PE,AODAI,"R$ 60,00","R$ 60,00","R$ 70,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,PEPINO,KG,PE,AODAI,"R$ 2,40","R$ 2,40","R$ 2,80",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,PEPINO,KG,PE,CAIPIRA,"R$ 2,00","R$ 2,00","R$ 2,33",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,PEPINO,SACO 28-30KG,PE,CAIPIRA,"R$ 60,00","R$ 60,00","R$ 70,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,PIMENTÃO VERDE,KG,PE-PB,PRIMEIRA,"R$ 5,71","R$ 6,43","R$ 6,43",FRACO,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,PIMENTÃO VERDE,CX.13A14,PE-PB,PRIMEIRA,"R$ 80,00","R$ 90,00","R$ 90,00",FRACO,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,PIMENTÃO VERDE,KG,PE-PB,SEGUNDA,"R$ 4,29","R$ 5,00","R$ 5,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,PIMENTÃO VERDE,CX.13A14,PE-PB,SEGUNDA,"R$ 60,00","R$ 70,00","R$ 70,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,QUIABO,CENTO,PE,CENTO,"R$ 20,00","R$ 20,00","R$ 20,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,QUIABO,KG,PE,KG,"R$ 10,00","R$ 10,00","R$ 10,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,RABANETE,"MOLHO 0,129 KG",PE,,"R$ 0,00","R$ 0,00","R$ 0,00",,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,REPOLHO,KG,PE,HÍBRIDO,"R$ 2,96","R$ 2,96","R$ 2,96",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,REPOLHO,SACO 25-27KG,PE-MG,HÍBRIDO,"R$ 80,00","R$ 80,00","R$ 90,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,REPOLHO,KG,,ROXO,"R$ 10,00","R$ 10,00","R$ 10,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,SALSA,"MOLHO 0,395 KG",PE,,"R$ 6,00","R$ 6,00","R$ 7,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,TOMATE,CX 25-28KG,PE-PB-BA,ESPECIAL,"R$ 210,00","R$ 220,00","R$ 230,00",FIRME,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,TOMATE,CX 25-28KG,PE-PB-BA,EXTRA,"R$ 240,00","R$ 250,00","R$ 260,00",FIRME,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,TOMATE,CX 25-28KG,PE-PB-BA,PRIMEIRA,"R$ 180,00","R$ 190,00","R$ 200,00",FIRME,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,TOMATE,CX 25-28KG,PE-PB,SEGUNDA,"R$ 150,00","R$ 160,00","R$ 170,00",FIRME,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,VAGEM,KG,PE,FINA,"R$ 10,00","R$ 10,00","R$ 10,00",ESTÁVEL,abrir gráfico
+2026-12-22,hortalicas,Hortalicas,VAGEM,KG,PE,GROSSA,"R$ 8,00","R$ 8,00","R$ 8,00",ESTÁVEL,abrir gráfico
+2026-12-22,pescados,Pescados,BACALHAU,CX 25 KG,,SAITH,"R$ 1.997,50","R$ 1.997,50","R$ 1.997,50",ESTÁVEL,abrir gráfico
+2026-12-22,pescados,Pescados,CAMARÃO COM CASCA,KG,SC,GRANDE,"R$ 39,00","R$ 39,00","R$ 39,00",ESTÁVEL,abrir gráfico
+2026-12-22,pescados,Pescados,CAMARÃO COM CASCA,KG,SC,MÉDIO,"R$ 33,00","R$ 33,00","R$ 33,00",ESTÁVEL,abrir gráfico
+2026-12-22,pescados,Pescados,CAMARÃO COM CASCA,KG,SC,PEQUENO,"R$ 29,00","R$ 29,00","R$ 29,00",ESTÁVEL,abrir gráfico
+2026-12-22,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,SC,ALBACORA,"R$ 11,90","R$ 12,50","R$ 12,50",ESTÁVEL,abrir gráfico
+2026-12-22,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,RS-SC,ANCHOVA,"R$ 15,60","R$ 15,60","R$ 18,90",ESTÁVEL,abrir gráfico
+2026-12-22,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,RS-SC,CASTANHA,"R$ 12,59","R$ 12,59","R$ 14,90",ESTÁVEL,abrir gráfico
+2026-12-22,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,,CAVALINHA,"R$ 9,99","R$ 12,50","R$ 12,90",ESTÁVEL,abrir gráfico
+2026-12-22,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,MA,CIOBA,"R$ 51,90","R$ 51,90","R$ 51,90",ESTÁVEL,abrir gráfico
+2026-12-22,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,RS-SC,CORVINA,"R$ 12,50","R$ 12,50","R$ 13,50",ESTÁVEL,abrir gráfico
+2026-12-22,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,SC,SARDINHA,"R$ 12,90","R$ 12,90","R$ 13,90",ESTÁVEL,abrir gráfico
+2026-12-22,pescados,Pescados,PEIXE DE ÁGUA SALGADA,KG,,TAINHA,"R$ 13,90","R$ 13,90","R$ 15,90",ESTÁVEL,abrir gráfico
